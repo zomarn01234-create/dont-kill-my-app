@@ -1,4 +1,4 @@
----
+عمران ---
 manufacturer:
     - huawei
 
